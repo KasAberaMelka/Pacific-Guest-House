@@ -4,193 +4,145 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pacific Guest House — Namuwongo Market, Kampala</title>
+<meta name="description" content="Pacific Guest House - Affordable Accommodation, Bar, DStv, Parties & Events in Namuwongo Market, Kampala. Call 0772 191 835">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Arial,Helvetica,sans-serif;background:#f3f1ea;color:#0f2438;line-height:1.5}
-  a{text-decoration:none;color:inherit}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
-  header{position:sticky;top:0;background:#f3f1ea;z-index:10;padding:14px 0}
-  nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .logo{font-weight:800;font-size:15px}
-  .logo span{color:#d9a441}
-  .links{display:flex;gap:22px;font-size:14px;font-weight:600}
-  .btn-blue{background:#1d5ac2;color:#fff!important;padding:10px 14px;border-radius:10px;font-size:13px;font-weight:700;display:inline-block}
-  .btn-dark{background:#0f2438;color:#fff!important;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:700;display:inline-block}
-  .btn-blue2{background:#1d5ac2;color:#fff!important;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:700;display:inline-block}
-  .hero{padding:28px 0 32px}
-  .eyebrow{color:#1d5ac2;font-size:11px;letter-spacing:2px;font-weight:800;margin-bottom:12px}
-  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
-  h1{font-size:62px;line-height:.95;letter-spacing:-2px;font-weight:900}
-  .hero p.lead{margin:18px 0;max-width:460px;color:#333;font-size:15px}
-  .hero-btns{display:flex;gap:10px;flex-wrap:wrap}
-  .hero-points{display:flex;gap:16px;margin-top:16px;font-size:12px;font-weight:700;flex-wrap:wrap}
-  .hero-points i{color:#d9a441;font-style:normal}
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .gallery img{width:100%;height:150px;object-fit:cover;border-radius:16px;display:block}
-  .gallery figcaption{font-size:10px;letter-spacing:1px;font-weight:800;color:#1d5ac2;margin-top:6px;border-left:3px solid #e8c36a;padding-left:6px}
-  .section2{background:#fff;padding:42px 0 50px;border-radius:24px 24px 0 0;margin-top:10px}
-  .sec-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:22px;flex-wrap:wrap}
-  .sec-head h2{font-size:38px;line-height:1.05}
-  .sec-head p{max-width:320px;font-size:14px;color:#555}
-  .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-  .card{border:1px solid #eee;padding:20px;border-radius:12px;background:#fffdf8;min-height:200px}
-  .card.dark{background:#0f2438;color:#fff;border-color:#0f2438}
-  .card small{font-size:10px;letter-spacing:1.5px;font-weight:800;color:#c9a13a}
-  .card h3{font-size:19px;margin:14px 0 8px}
-  .card p{font-size:13.5px;color:#555}
-  .card.dark p{color:#d6dce3}
-  .card a{display:inline-block;margin-top:16px;font-size:13px;font-weight:800;color:#c9a13a}
-
-  /* === NEW SECTION FROM YOUR 2ND SCREENSHOT === */
-  .gather{padding:40px 0 50px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;background:#fff}
-  .gather-gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .gather-gallery img{width:100%;object-fit:cover;border-radius:6px;display:block}
-  .gather-gallery img.tall{height:210px}
-  .gather-gallery img.short{height:140px}
-  .gather-gallery .cap{font-size:9px;letter-spacing:1px;font-weight:800;color:#1d5ac2;margin-top:6px;border-left:3px solid #e8c36a;padding-left:6px}
-  .gather h2{font-size:44px;line-height:1.05;letter-spacing:-1px}
-  .gather p.desc{margin:14px 0;color:#444;font-size:14px;max-width:420px}
-  .gather ul{list-style:none;margin-top:16px}
-  .gather li{font-size:14px;margin-bottom:10px}
-  .gather li::before{content:"✓ ";color:#c9a13a;font-weight:900}
-
-  /* FAQ */
-  .faq{padding:50px 0;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;background:#fffdf8}
-  .faq h2{font-size:44px;line-height:1}
-  .faq details{border-bottom:1px solid #ddd;padding:14px 0;cursor:pointer}
-  .faq summary{font-weight:700;font-size:14px;list-style:none}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq p{font-size:13px;color:#555;margin-top:8px;max-width:480px}
-
-  /* CTA BLUE */
-  .cta-blue{background:#1d5ac2;color:#fff;padding:44px 0}
-  .cta-blue .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
-  .cta-blue h2{font-size:42px;line-height:1.05}
-  .cta-blue p{font-size:14px;max-width:300px;color:#e8eefc}
-  .cta-blue .call{background:#0f2438;color:#fff;padding:12px 16px;border-radius:8px;font-weight:800;font-size:14px;display:inline-block}
-
-  /* FOOTER */
-  footer{background:#0f2438;color:#fff;padding:32px 0}
-  footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:20px}
-  footer h4{font-size:14px;margin-bottom:10px}
-  footer p,footer li{font-size:13px;color:#cbd5e1;line-height:1.8;list-style:none}
-  footer .logo{color:#fff}
-
-  @media(max-width:760px){
-    h1{font-size:44px}.hero-grid,.cards,.gather,.faq,footer .wrap{grid-template-columns:1fr}
-    .links{display:none}.gather h2,.faq h2,.cta-blue h2{font-size:34px}
-  }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f3f1ea;color:#0f2438;line-height:1.5}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:#f3f1ea;z-index:10;padding:14px 0;border-bottom:1px solid #e5e0d0}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:900;font-size:15px}
+.logo span{color:#d9a441}
+.links{display:flex;gap:22px;font-size:14px;font-weight:700}
+.btn-blue{background:#1d5ac2;color:#fff!important;padding:10px 14px;border-radius:10px;font-size:13px;font-weight:800}
+.btn-dark{background:#0f2438;color:#fff!important;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:800}
+.btn-blue2{background:#1d5ac2;color:#fff!important;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:800}
+.hero{padding:28px 0 10px}
+.eyebrow{color:#1d5ac2;font-size:11px;letter-spacing:2px;font-weight:800;margin-bottom:12px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+h1{font-size:62px;line-height:.95;letter-spacing:-2px;font-weight:900}
+.hero p.lead{margin:18px 0;max-width:460px;color:#333;font-size:15px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap}
+.hero-points{display:flex;gap:14px;margin-top:16px;font-size:12px;font-weight:800;flex-wrap:wrap}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:16px;display:block}
+.gallery img.full{grid-column:1/3;height:280px}
+.cap{font-size:10px;letter-spacing:1px;font-weight:800;color:#1d5ac2;margin-top:8px;border-left:3px solid #e8c36a;padding-left:6px}
+.photos-section{padding:30px 0 10px}
+.photos-section h2{font-size:32px;margin-bottom:6px}
+.photos-section p{font-size:14px;color:#555;margin-bottom:16px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photo-card{background:#fff;padding:10px;border-radius:14px;border:1px solid #eee}
+.photo-card img{width:100%;height:240px;object-fit:cover;border-radius:10px;display:block}
+.photo-card span{font-size:11px;font-weight:800;color:#1d5ac2;display:block;margin-top:8px}
+.photo-card small{font-size:12px;color:#555}
+.section2{background:#fff;padding:42px 0 50px;border-radius:24px 24px 0 0;margin-top:30px}
+.sec-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:22px;flex-wrap:wrap}
+.sec-head h2{font-size:38px;line-height:1.05}
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.card{border:1px solid #eee;padding:20px;border-radius:12px;background:#fffdf8}
+.card.dark{background:#0f2438;color:#fff}
+.card small{font-size:10px;letter-spacing:1.5px;font-weight:800;color:#c9a13a}
+.card h3{font-size:19px;margin:14px 0 8px}
+.card p{font-size:13.5px;color:#555}
+.card.dark p{color:#d6dce3}
+.card a{display:inline-block;margin-top:16px;font-size:13px;font-weight:800;color:#c9a13a}
+.gather{padding:40px 0 50px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;background:#fff}
+.gather img{width:100%;height:320px;object-fit:cover;border-radius:12px}
+.gather h2{font-size:44px;line-height:1.05}
+.gather p{margin:14px 0;color:#444;font-size:14px}
+.gather ul{list-style:none}
+.gather li{font-size:14px;margin-bottom:10px}
+.gather li::before{content:"✓ ";color:#c9a13a;font-weight:900}
+.faq{padding:50px 0;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;background:#fffdf8}
+.faq h2{font-size:44px}
+.faq details{border-bottom:1px solid #ddd;padding:14px 0}
+.faq summary{font-weight:700;font-size:14px;cursor:pointer}
+.faq p{font-size:13px;color:#555;margin-top:8px}
+.cta-blue{background:#1d5ac2;color:#fff;padding:44px 0}
+.cta-blue .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.cta-blue h2{font-size:42px;line-height:1.05}
+.cta-blue .call{background:#0f2438;color:#fff;padding:12px 16px;border-radius:8px;font-weight:800;display:inline-block}
+footer{background:#0f2438;color:#fff;padding:32px 0}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:20px}
+footer p,footer li{font-size:13px;color:#cbd5e1;line-height:1.8;list-style:none}
+footer h4{margin-bottom:8px}
+@media(max-width:760px){h1{font-size:44px}.hero-grid,.cards,.gather,.faq,footer .wrap,.photos{grid-template-columns:1fr}.links{display:none}.gallery img{height:160px}.gallery img.full{height:220px}.photo-card img{height:220px}}
 </style>
 </head>
 <body>
 
-<header><div class="wrap"><nav>
-  <div class="logo"><span>▲</span> pacific guest house</div>
-  <div class="links"><a href="#stay">Stay</a><a href="#events">Events</a><a href="#questions">Questions</a></div>
-  <a class="btn-blue" href="tel:+256772191835">Call to book</a>
-</nav></div></header>
+<header><div class="wrap"><nav><div class="logo"><span>▲</span> pacific guest house</div><div class="links"><a href="#stay">Stay</a><a href="#photos">Photos</a><a href="#events">Events</a><a href="#questions">Questions</a></div><a class="btn-blue" href="tel:+256772191835">Call to book</a></nav></div></header>
 
 <main class="wrap">
   <section class="hero">
-    <div class="eyebrow">NAMUWONGO MARKET &nbsp;·&nbsp; KAMPALA</div>
+    <div class="eyebrow">NAMUWONGO MARKET · KAMPALA</div>
     <div class="hero-grid">
       <div>
         <h1>A<br>comfortab<br>stay in<br>the city.</h1>
         <p class="lead">Affordable rooms, a welcoming bar and practical spaces for parties and events, all with the ease of a guest house made for Kampala.</p>
         <div class="hero-btns"><a class="btn-blue2" href="#book">Book a room</a><a class="btn-dark" href="#contact">Contact the house</a></div>
-        <div class="hero-points"><span><i>•</i> Affordable rates</span><span><i>•</i> DStv in rooms</span><span><i>•</i> Ample parking</span></div>
+        <div class="hero-points"><span>• Pocket-friendly rates</span><span>• DStv in rooms</span><span>• Ample parking</span></div>
       </div>
-      <div class="gallery">
-        <figure><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80"><figcaption>KAMPALA · WARM WELCOME</figcaption></figure>
-        <figure><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80"><figcaption>ROOM · READY TO REST</figcaption></figure>
-        <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"><figcaption>BAR · AFTER HOURS</figcaption></figure>
+      <div>
+        <div class="gallery">
+          <img class="full" src="sign.jpg" alt="Pacific Guest House Signboard - Namuwongo Market">
+          <img src="house.jpg" alt="Pacific Guest House Building">
+          <img src="gate.jpg" alt="Pacific Guest House Secure Gate">
+        </div>
+        <div class="cap">PACIFIC GUEST HOUSE · REAL PHOTOS · ACCOMMODATION · BAR · DSTV · PARTIES · PARKING</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="photos-section" id="photos">
+    <h2>Our Place — Real Photos</h2>
+    <p>See the real Pacific Guest House before you come. Easy to find, safe and secure.</p>
+    <div class="photos">
+      <div class="photo-card">
+        <img src="sign.jpg" alt="Our Signboard">
+        <span>OUR SIGNBOARD</span>
+        <small>Namuwongo Market — Accommodation, Bar, DStv, Parties & Parking. Call 0772 191 835</small>
+      </div>
+      <div class="photo-card">
+        <img src="house.jpg" alt="Our Building">
+        <span>OUR BUILDING</span>
+        <small>Clean, comfortable guest house in the heart of Namuwongo, Kampala.</small>
+      </div>
+      <div class="photo-card">
+        <img src="gate.jpg" alt="Secure Gate">
+        <span>SECURE GATE · SAFE COMPOUND</span>
+        <small>Secure gate, safe compound and ample parking for all guests.</small>
+      </div>
+      <div class="photo-card">
+        <img src="outside.jpg" alt="Street View - Easy to find">
+        <span>STREET VIEW · EASY TO FIND</span>
+        <small>Right on the main road in Namuwongo Market — you cannot miss us.</small>
       </div>
     </div>
   </section>
 </main>
 
-<section class="section2"><div class="wrap">
-  <div class="sec-head"><div><div class="eyebrow" style="color:#666">WHAT BRINGS YOU HERE</div><h2>Choose your kind of stay.</h2></div>
-  <p>Whether you need a quiet room, a drink after the day or a place to gather, the essentials are close at hand.</p></div>
-  <div class="cards" id="stay">
-    <div class="card dark"><small>MOST PRACTICAL</small><h3>Guest rooms</h3><p>Comfortable accommodation with DStv and affordable rates. Call for availability and today's room price.</p><a href="#book">Ask for a room →</a></div>
-    <div class="card"><small>UNWIND HERE</small><h3>Bar evenings</h3><p>A relaxed place to meet, have a drink and settle into the evening without leaving the house.</p><a href="#contact">Call the bar →</a></div>
-    <div class="card" id="events"><small>BRING YOUR PEOPLE</small><h3>Parties & events</h3><p>Use Pacific Guest House for party hosting or event organising, with ample parking for your guests.</p><a href="#book">Plan your event →</a></div>
-  </div>
-</div></section>
+<section class="section2"><div class="wrap"><div class="sec-head"><div><div class="eyebrow" style="color:#666">WHAT BRINGS YOU HERE</div><h2>Choose your kind of stay.</h2></div><p style="max-width:320px;font-size:14px;color:#555">Whether you need a quiet room, a drink after the day or a place to gather, the essentials are close at hand.</p></div>
+<div class="cards" id="stay">
+  <div class="card dark"><small>MOST PRACTICAL</small><h3>Guest rooms</h3><p>Comfortable accommodation with DStv and pocket-friendly rates. Call for availability and today's room price.</p><a href="#book">Ask for a room →</a></div>
+  <div class="card"><small>UNWIND HERE</small><h3>Bar evenings</h3><p>A relaxed place to meet, have a drink and settle into the evening without leaving the house.</p><a href="#contact">Call the bar →</a></div>
+  <div class="card" id="events"><small>BRING YOUR PEOPLE</small><h3>Parties & events</h3><p>Use Pacific Guest House for party hosting or event organising, with ample parking for your guests.</p><a href="#book">Plan your event →</a></div>
+</div></div></section>
 
-<!-- GATHERING SECTION - 2ND IMAGE -->
-<section style="background:#fff"><div class="wrap">
-  <div class="gather">
-    <div>
-      <div class="gather-gallery">
-        <img class="tall" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80">
-        <img class="tall" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80">
-        <img class="short" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&q=80">
-        <img class="short" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80">
-        <img class="short" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80">
-        <img class="short" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&q=80">
-      </div>
-      <div class="cap">GATHER · SHARE THE EVENING</div>
-    </div>
-    <div>
-      <h2>Make space<br>for a good<br>gathering.</h2>
-      <p class="desc">From a family celebration to a planned event, our team helps you organise the setting, while guests enjoy easy access and room to park.</p>
-      <ul>
-        <li>Party hosting and event organising</li>
-        <li>Bar access for relaxed evenings</li>
-        <li>Ample parking on site</li>
-      </ul>
-    </div>
-  </div>
-</div></section>
+<section style="background:#fff"><div class="wrap"><div class="gather"><div><img src="gate.jpg" alt="Pacific Guest House Gate"><div class="cap">GATHER · SHARE THE EVENING</div></div><div><h2>Make space<br>for a good<br>gathering.</h2><p>From a family celebration to a planned event, our team helps you organise the setting, while guests enjoy easy access and room to park.</p><ul><li>Party hosting and event organising</li><li>Bar access for relaxed evenings</li><li>Secure gate + Ample parking on site</li></ul></div></div></div></section>
 
-<!-- FAQ SECTION -->
-<section style="background:#fffdf8"><div class="wrap">
-  <div class="faq" id="questions">
-    <div>
-      <div class="eyebrow">BEFORE YOU ARRIVE</div>
-      <h2>Good to<br>know.</h2>
-    </div>
-    <div>
-      <details open>
-        <summary>▸ How do I book a room?</summary>
-        <p>Call Pacific Guest House directly to ask about availability and affordable accommodation rates.</p>
-      </details>
-      <details>
-        <summary>▸ Is DStv available?</summary>
-        <p>Yes — DStv is available in rooms. Ask when you call to confirm your room type.</p>
-      </details>
-      <details>
-        <summary>▸ Can you host my event?</summary>
-        <p>Yes — we help with party hosting and event organising. Call us to plan dates, space and parking for your guests.</p>
-      </details>
-      <details>
-        <summary>▸ Where are you located?</summary>
-        <p>Namuwongo Market, Kampala, Uganda — easy to reach, with ample parking on site.</p>
-      </details>
-    </div>
-  </div>
-</div></section>
+<section style="background:#fffdf8"><div class="wrap"><div class="faq" id="questions"><div><div class="eyebrow">BEFORE YOU ARRIVE</div><h2>Good to<br>know.</h2></div><div>
+<details open><summary>How do I book a room?</summary><p>Call Pacific Guest House directly to ask about availability and pocket-friendly rates.</p></details>
+<details><summary>Is DStv available?</summary><p>Yes — DStv is available in rooms. Ask when you call to confirm your room type.</p></details>
+<details><summary>Can you host my event?</summary><p>Yes — we help with party hosting and event organising. Call us to plan dates, space and parking.</p></details>
+<details><summary>Where are you located?</summary><p>Namuwongo Market, Kampala, Uganda — easy to reach, with secure gate and ample parking on site.</p></details>
+</div></div></div></section>
 
-<!-- BLUE CTA -->
-<section class="cta-blue"><div class="wrap">
-  <div>
-    <div class="eyebrow" style="color:#fff">YOUR NEXT STAY STARTS HERE</div>
-    <h2>Call Pacific Guest<br>House.</h2>
-  </div>
-  <div>
-    <p>Ask about rooms, rates, the bar or your next event.</p><br>
-    <a class="call" href="tel:+256772191835">Call +256 772 191 835</a>
-  </div>
-</div></section>
+<section class="cta-blue" id="book"><div class="wrap"><div><div class="eyebrow" style="color:#fff">YOUR NEXT STAY STARTS HERE</div><h2>Call Pacific Guest<br>House.</h2></div><div><p>Ask about rooms, rates, the bar or your next event.</p><br><a class="call" href="tel:+256772191835">Call +256 772 191 835</a><p style="margin-top:10px;font-size:13px">Also: 0702 355 083 · 0775 940 962</p></div></div></section>
 
-<!-- FOOTER -->
-<footer id="contact"><div class="wrap">
-  <div><div class="logo">▲ pacific guest house</div><p>A comfortable, affordable place to stay and gather in Namuwongo Market, Kampala.</p></div>
-  <div><h4>Contact</h4><ul><li>+256 772 191 835</li><li>0702 355 083</li><li>0775 940 962</li></ul></div>
-  <div><h4>Visit</h4><p>Namuwongo Market<br>Kampala, Uganda</p></div>
-</div></footer>
+<footer id="contact"><div class="wrap"><div><div class="logo">▲ pacific guest house</div><p>A comfortable, affordable place to stay and gather in Namuwongo Market, Kampala.</p></div><div><h4>Contact</h4><ul><li>+256 772 191 835</li><li>0702 355 083</li><li>0775 940 962</li></ul></div><div><h4>Visit</h4><p>Namuwongo Market<br>Kampala, Uganda</p></div></div></footer>
 
 </body>
 </html>
